@@ -1,0 +1,32 @@
+{
+  "name": "jorge-portfolio",
+  "version": "1.2.0",
+  "description": "Portfolio profesional de Jorge Alberto Valenzuela Castañón",
+  "main": "mpjv.html",
+  "scripts": {
+    "start": "http-server ./ -p 5500 -a 127.0.0.1 -c-1",
+    "dev": "http-server ./ -p 5500 -a 127.0.0.1 -c-1",
+    "build": "echo 'Static site - no build needed'",
+    "serve": "http-server ./ -p 5500 -a 127.0.0.1 -c-1",
+    "sync:i18n": "node scripts/sync-i18n.js"
+  },
+  "keywords": [
+    "portfolio",
+    "developer",
+    "full-stack",
+    "react",
+    "nodejs",
+    "javascript"
+  ],
+  "author": "Jorge Alberto Valenzuela Castañón <jorge130204@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yorsh130204/portfolio"
+  },
+  "homepage": "https://yorsh130204.github.io/portfolio",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,65 @@
+{
+  "name": "JORGE ALBERTO VALENZUELA CASTAÑÓN",
+  "title": "DESARROLLADOR DE SOFTWARE | FULLSTACK | GESTIÓN DE SISTEMAS",
+  "summary": "",
+  "education": [
+    {
+      "degree": "Ingeniería en Tecnologías de la Información, área Desarrollo y Gestión de Software",
+      "institution": "Universidad Tecnológica de Chihuahua (UTCH)",
+      "year": "2024 – Actualidad",
+      "status": "En curso"
+    },
+    {
+      "degree": "Técnico Superior Universitario en Tecnologías de la Información, área Desarrollo de Software",
+      "institution": "Universidad Tecnológica de Chihuahua (UTCH)",
+      "year": "2022 - 2024",
+      "status": "Graduado"
+    },
+    {
+      "degree": "Bachillerato Tecnológico en Programación",
+      "institution": "Colegio de Estudios Científicos y Tecnológicos del Estado de Chihuahua (CECyTECH)",
+      "year": "2019 - 2022",
+      "status": "Graduado"
+    }
+  ],
+  "experience": [
+    {
+      "position": "Desarrollador y Gestor de Software",
+      "company": "Dirección de Seguridad Pública Municipal (Municipio de Chihuahua)",
+      "period": "2024 – Actualidad",
+      "description": "Desarrollo de sistemas internos con enfoque en backend y frontend; implementación de soluciones para control de accesos y documentos; atención y soporte a usuarios finales. Contrato por interinato, renovación sujeta cada 6 meses."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Serenitech",
+      "description": "Brazalete y aplicación (móvil/web) para niños con TEA. Desarrollado con Next.js, React Native, Firebase y ESP32 para facilitar cuidado y seguimiento.",
+      "technologies": ["Next.js", "React Native", "Firebase", "ESP32"],
+      "status": "Finalizado"
+    },
+    {
+      "title": "Kolabr",
+      "description": "Plataforma integral de coordinación para la gestión eficiente de tareas y equipos.",
+      "technologies": ["SvelteKit"],
+      "status": "Finalizado"
+    }
+  ],
+  "skills": [
+    "Lenguajes: PHP, TypeScript, JavaScript, Java, C#",
+    "Frontend: Next.js, React, React Native, HTML, CSS, Bootstrap",
+    "Backend: CakePHP, Node.js, Yii2",
+    "Bases de datos: MariaDB, MySQL, PostgreSQL, MongoDB",
+    "Herramientas: Postman, Docker, Git, GitHub, Vercel",
+    "Diseño/UI: Figma"
+  ],
+  "contact": {
+    "email": "jorge130204@gmail.com",
+    "phone": "+52 (614)-151-0609",
+    "location": "Chihuahua, Chihuahua, México",
+    "availability": "Disponible para proyectos y oportunidades"
+  },
+  "languages": [
+    { "name": "Español", "level": "Nativo", "flag": "🇪🇸" },
+    { "name": "Inglés", "level": "Avanzado (B2)", "flag": "🇺🇸" }
+  ]
+}

@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jorge Alberto Valenzuela Castañón - Portfolio</title>
+    <meta name="description" content="Desarrollador Full-stack especializado en React, Node.js y aplicaciones multiplataforma. TSU en Desarrollo de Software.">
+    <meta name="keywords" content="desarrollador, full-stack, react, nodejs, javascript, portfolio">
+    <meta name="author" content="Jorge Alberto Valenzuela Castañón">
+    
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#2563eb">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Jorge Valenzuela">
+    
+    <!-- Icons -->
+    <link rel="icon" href="public/PersonalLogo.png">
+    <link rel="apple-touch-icon" href="public/PersonalLogo.png">
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- Fonts and Styles -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            900: '#1e3a8a'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-inter bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-200/50 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-3">
+                    <img src="public/logo.png" alt="Logo" class="w-10 h-10 rounded-full ring-2 ring-primary-500/20">
+                    <span class="font-semibold text-gray-900">Jorge Valenzuela</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#about" class="nav-link" id="nav-about">Sobre Mí</a>
+                    <a href="#experience" class="nav-link" id="nav-experience">Experiencia</a>
+                    <a href="#projects" class="nav-link" id="nav-projects">Proyectos</a>
+                    <a href="#skills" class="nav-link" id="nav-skills">Habilidades</a>
+                    <a href="#education" class="nav-link" id="nav-education">Educación</a>
+                    <a href="#contact" class="nav-link" id="nav-contact">Contacto</a>
+                </div>
+                <div class="flex items-center gap-3">
+                    <div id="lang-switch" class="hidden md:flex items-center gap-2">
+                        <button class="lang-btn text-sm px-3 py-1 rounded-full transition-all duration-200 hover:bg-gray-100" data-lang="es">ES</button>
+                        <button class="lang-btn text-sm px-3 py-1 rounded-full transition-all duration-200 hover:bg-gray-100" data-lang="en">EN</button>
+                    </div>
+                    <button class="md:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors" id="mobile-menu-btn">
+                        <i data-lucide="menu" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="fixed inset-0 z-40 hidden" id="mobile-menu">
+        <div class="fixed inset-0 bg-black/20 backdrop-blur-sm" id="mobile-menu-overlay"></div>
+        <div class="fixed top-0 right-0 h-full w-64 bg-white shadow-xl transform translate-x-full transition-transform duration-300" id="mobile-menu-panel">
+            <div class="p-6">
+                <div class="flex justify-between items-center mb-8">
+                    <span class="font-semibold text-gray-900">Menú</span>
+                    <button class="p-2 rounded-lg hover:bg-gray-100 transition-colors" id="mobile-menu-close">
+                        <i data-lucide="x" class="w-5 h-5"></i>
+                    </button>
+                </div>
+                <nav class="space-y-4">
+                    <a href="#about" class="block py-2 text-gray-600 hover:text-primary-600 font-medium transition-colors" id="mobile-nav-about">Sobre Mí</a>
+                    <a href="#experience" class="block py-2 text-gray-600 hover:text-primary-600 font-medium transition-colors" id="mobile-nav-experience">Experiencia</a>
+                    <a href="#projects" class="block py-2 text-gray-600 hover:text-primary-600 font-medium transition-colors" id="mobile-nav-projects">Proyectos</a>
+                    <a href="#skills" class="block py-2 text-gray-600 hover:text-primary-600 font-medium transition-colors" id="mobile-nav-skills">Habilidades</a>
+                    <a href="#education" class="block py-2 text-gray-600 hover:text-primary-600 font-medium transition-colors" id="mobile-nav-education">Educación</a>
+                    <a href="#contact" class="block py-2 text-gray-600 hover:text-primary-600 font-medium transition-colors" id="mobile-nav-contact">Contacto</a>
+                    <div class="pt-4 border-t border-gray-200">
+                        <div class="flex gap-2">
+                            <button class="lang-btn text-sm px-3 py-1 rounded-full bg-gray-100 hover:bg-gray-200 transition-all" data-lang="es">ES</button>
+                            <button class="lang-btn text-sm px-3 py-1 rounded-full bg-gray-100 hover:bg-gray-200 transition-all" data-lang="en">EN</button>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </div>
+
+    <main class="pt-16">
+        <!-- Hero Section -->
+        <section class="relative py-20 lg:py-32 overflow-hidden">
+            <div class="absolute inset-0 bg-gradient-to-r from-primary-600/5 to-indigo-600/5"></div>
+            <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <div class="mb-8">
+                        <img 
+                            src="public/logo.png" 
+                            alt="Jorge Alberto Valenzuela Castañón" 
+                            class="w-32 h-32 mx-auto rounded-full shadow-large ring-4 ring-white/50 object-cover"
+                        />
+                    </div>
+                    <h1 class="text-4xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+                        <span id="hero-name">Jorge Alberto</span>
+                        <span class="block text-primary-600" id="hero-last">Valenzuela Castañón</span>
+                    </h1>
+                    <div id="hero-title" class="text-xl font-medium text-gray-700 mb-2">Desarrollador Full-stack</div>
+                    <div class="text-xl lg:text-2xl text-gray-600 mb-4 h-8">
+                        <span id="typing-title" class="typing-cursor"></span>
+                    </div>
+                    <p class="text-lg text-gray-500 mb-8 max-w-2xl mx-auto">
+                        <span id="age">20</span> <span id="age-unit"></span>  • <span id="hero-location">Chihuahua, México</span>
+                    </p>
+                    
+                    <!-- Social Links -->
+                    <div class="flex justify-center space-x-6 mb-12">
+                        <a href="https://github.com/yorsh130204" target="_blank" rel="noopener noreferrer" 
+                           class="social-link bg-white hover:bg-gray-50 text-gray-700 hover:text-gray-900 p-4 rounded-full shadow-soft hover:shadow-medium transition-all duration-300">
+                            <i data-lucide="github" class="w-6 h-6"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/jorge-alberto-valenzuela-castañón-a1a3b3281" target="_blank" rel="noopener noreferrer"
+                           class="social-link bg-white hover:bg-blue-50 text-blue-600 hover:text-blue-700 p-4 rounded-full shadow-soft hover:shadow-medium transition-all duration-300">
+                            <i data-lucide="linkedin" class="w-6 h-6"></i>
+                        </a>
+                        <a href="https://twitter.com/JorgeVa130204" target="_blank" rel="noopener noreferrer"
+                           class="social-link bg-white hover:bg-sky-50 text-sky-500 hover:text-sky-600 p-4 rounded-full shadow-soft hover:shadow-medium transition-all duration-300">
+                            <i data-lucide="twitter" class="w-6 h-6"></i>
+                        </a>
+                        <a id="cv-link-hero" href="public/Curriculum%20Vitae%20(Espa%C3%B1ol).pdf" target="_blank" rel="noopener noreferrer"
+                           class="social-link bg-primary-600 hover:bg-primary-700 text-white p-4 rounded-full shadow-soft hover:shadow-medium transition-all duration-300">
+                            <i data-lucide="download" class="w-6 h-6"></i>
+                        </a>
+                    </div>
+
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <a href="#projects" id="btn-projects" class="btn-primary">
+                            <span id="txt-projects">Ver Proyectos</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                        </a>
+                        <a href="#contact" id="btn-contact" class="btn-secondary">
+                            <span id="txt-contact">Contactar</span>
+                            <i data-lucide="mail" class="w-4 h-4 ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 bg-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="section-title" id="title-about">Sobre Mí</h2>
+                    <p class="section-subtitle" id="subtitle-about">Conoce mi trayectoria y experiencia en desarrollo de software</p>
+                </div>
+                
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6">
+                        <div class="prose prose-lg text-gray-600">
+                            <p class="text-lg leading-relaxed" id="hero-summary">
+                                Técnico Superior Universitario en Desarrollo de Software Multiplataforma con sólida experiencia en tecnologías web y móviles. Especializado en JavaScript, React, Node.js y desarrollo de aplicaciones completas. Apasionado por crear soluciones innovadoras y eficientes.
+                            </p>
+                            <p class="text-lg leading-relaxed" id="about-detail-1">
+                                Mi formación en la Universidad Tecnológica de Chihuahua me ha proporcionado una base sólida en programación y desarrollo de software. He trabajado en diversos proyectos que abarcan desde aplicaciones web hasta soluciones IoT.
+                            </p>
+                            <p class="text-lg leading-relaxed" id="about-detail-2">
+                                Siempre estoy buscando nuevos desafíos que me permitan aplicar mis conocimientos y seguir creciendo profesionalmente en el mundo del desarrollo de software.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="stat-card">
+                            <div class="text-3xl font-bold text-primary-600 mb-2" id="stat-projects">5+</div>
+                            <div class="text-gray-600" id="stat-label-projects">Proyectos Completados</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="text-3xl font-bold text-primary-600 mb-2" id="stat-experience">2+</div>
+                            <div class="text-gray-600" id="stat-label-experience">A os de Experiencia</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="text-3xl font-bold text-primary-600 mb-2" id="stat-technologies">12+</div>
+                            <div class="text-gray-600" id="stat-label-technologies">Tecnolog as</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="text-3xl font-bold text-primary-600 mb-2" id="stat-graduation">2024</div>
+                            <div class="text-gray-600" id="stat-label-graduation">A o de Graduaci n</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="py-20 bg-gray-50">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="section-title" id="title-experience">Experiencia</h2>
+                    <p class="section-subtitle" id="subtitle-experience">Mi trayectoria profesional en desarrollo de software</p>
+                </div>
+                
+                <div class="max-w-4xl mx-auto" id="experience-container">
+                    <!-- La experiencia se cargará dinámicamente -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20 bg-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="section-title" id="title-projects">Proyectos Destacados</h2>
+                    <p class="section-subtitle" id="subtitle-projects">Soluciones innovadoras que he desarrollado</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto" id="projects-container">
+                    <!-- Los proyectos se cargarán dinámicamente -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-20 bg-gray-50">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="section-title" id="title-skills">Habilidades Técnicas</h2>
+                    <p class="section-subtitle" id="subtitle-skills">Tecnologías y herramientas que domino</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16" id="skills-container">
+                    <!-- Las habilidades se cargarán dinámicamente -->
+                </div>
+
+                <!-- Languages -->
+                <div class="max-w-4xl mx-auto">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-8 text-center" id="title-languages">Idiomas</h3>
+                    <div class="grid md:grid-cols-2 gap-6" id="languages-container">
+                        <!-- Los idiomas se cargarán dinámicamente -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="py-20 bg-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="section-title" id="title-education">Educación</h2>
+                    <p class="section-subtitle" id="subtitle-education">Formación académica y certificaciones</p>
+                </div>
+                
+                <div class="max-w-4xl mx-auto" id="education-container">
+                    <!-- La educación se cargará dinámicamente -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-gray-900 text-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl lg:text-4xl font-bold mb-4" id="title-contact">¿Trabajamos Juntos?</h2>
+                    <p class="text-xl text-gray-300 max-w-2xl mx-auto" id="subtitle-contact">
+                        Estoy disponible para nuevos proyectos y oportunidades laborales. ¡Conectemos!
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-8">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i data-lucide="mail" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg mb-1" id="contact-label-email">Email</h3>
+                                <a id="contact-email" href="mailto:jorge130204@gmail.com" class="text-gray-300 hover:text-white transition-colors">
+                                    jorge130204@gmail.com
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i data-lucide="phone" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg mb-1" id="contact-label-phone">Teléfono</h3>
+                                <a id="contact-phone" href="tel:+526141234567" class="text-gray-300 hover:text-white transition-colors">
+                                    +52 614 123 4567
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i data-lucide="map-pin" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg mb-1" id="contact-label-location">Ubicación</h3>
+                                <p class="text-gray-300" id="contact-location">Chihuahua, México</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i data-lucide="calendar" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg mb-1" id="contact-label-availability">Disponibilidad</h3>
+                                <p class="text-gray-300" id="contact-availability">Disponible para proyectos freelance</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gray-800 rounded-2xl p-8">
+                        <form class="space-y-6" id="contact-form">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-300 mb-2" id="label-name">Nombre</label>
+                                <input 
+                                    type="text" 
+                                    id="name" 
+                                    name="name" 
+                                    required
+                                    class="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent text-white placeholder-gray-400"
+                                    placeholder="Tu nombre"
+                                >
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-300 mb-2" id="label-email">Email</label>
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    name="email" 
+                                    required
+                                    class="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent text-white placeholder-gray-400"
+                                    placeholder="tu@email.com"
+                                >
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-gray-300 mb-2" id="label-message">Mensaje</label>
+                                <textarea 
+                                    id="message" 
+                                    name="message" 
+                                    rows="4" 
+                                    required
+                                    class="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent text-white placeholder-gray-400 resize-none"
+                                    placeholder="Cuéntame sobre tu proyecto..."
+                                ></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary w-full">
+                                <span id="btn-submit-label">Enviar Mensaje</span>
+                                <i data-lucide="send" class="w-4 h-4 ml-2" aria-hidden="true"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-gray-800 py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <p class="text-gray-400" id="footer-rights">
+                        © 2024 Jorge Alberto Valenzuela Castañón. Todos los derechos reservados.
+                    </p>
+                </div>
+                <div class="flex space-x-6">
+                    <a id="cv-link-footer" href="public/Curriculum%20Vitae%20(Espa%C3%B1ol).pdf" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors">CV</a>
+                    <a href="https://github.com/yorsh130204" target="_blank" rel="noopener noreferrer" 
+                       class="text-gray-400 hover:text-white transition-colors">
+                        <i data-lucide="github" class="w-5 h-5"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/jorge-alberto-valenzuela-castañón-a1a3b3281" target="_blank" rel="noopener noreferrer"
+                       class="text-gray-400 hover:text-white transition-colors">
+                        <i data-lucide="linkedin" class="w-5 h-5"></i>
+                    </a>
+                    <a href="https://twitter.com/JorgeVa130204" target="_blank" rel="noopener noreferrer"
+                       class="text-gray-400 hover:text-white transition-colors">
+                        <i data-lucide="twitter" class="w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- PWA Install Banner -->
+    <div id="pwa-install-banner" class="fixed bottom-4 left-4 right-4 bg-primary-600 text-white p-4 rounded-lg shadow-lg transform translate-y-full transition-transform duration-300 z-50 hidden">
+        <div class="flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <i data-lucide="smartphone" class="w-6 h-6"></i>
+                <div>
+                    <p class="font-medium">Instalar Aplicación</p>
+                    <p class="text-sm text-blue-100">Accede más rápido desde tu dispositivo</p>
+                </div>
+            </div>
+            <div class="flex space-x-2">
+                <button id="pwa-install-btn" class="bg-white text-primary-600 px-4 py-2 rounded-lg font-medium hover:bg-gray-100 transition-colors">
+                    Instalar
+                </button>
+                <button id="pwa-dismiss-btn" class="text-blue-100 hover:text-white p-2">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="scrpts.js"></script>
+</body>
+</html>

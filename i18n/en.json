@@ -1,0 +1,94 @@
+{
+  "txt-projects": "View Projects",
+  "txt-contact": "Contact",
+  "title-about": "About Me",
+  "subtitle-about": "Learn about my background and experience in software development",
+  "title-projects": "Featured Projects",
+  "subtitle-projects": "Innovative solutions I have developed",
+  "title-skills": "Technical Skills",
+  "subtitle-skills": "Technologies and tools I master",
+  "title-experience": "Experience",
+  "subtitle-experience": "My professional journey in software development",
+  "title-education": "Education",
+  "subtitle-education": "Academic background",
+  "title-contact": "Work Together?",
+  "subtitle-contact": "I'm available for new projects and job opportunities. Let's connect!",
+  "typewriter": [
+    "Full-stack Developer",
+    "TSU in Multiplatform Development",
+    "React & Node.js Specialist",
+    "Creator of Innovative Applications"
+  ],
+  "hero-summary": "Técnico Superior Universitario en Desarrollo de Software Multiplataforma with solid experience in web and mobile technologies. Specialized in JavaScript, React, Node.js, and end-to-end application development. Passionate about building innovative and efficient solutions.",
+  "about-detail-1": "My studies at the Universidad Tecnológica de Chihuahua provided me with a solid foundation in programming and software development. I have worked on various projects ranging from web applications to IoT solutions.",
+  "about-detail-2": "I am always seeking new challenges that allow me to apply my knowledge and continue growing professionally in the world of software development.",
+  "projects": [
+    {
+      "title": "Kolabr",
+      "description": "Comprehensive coordination platform for efficient task and team management with intuitive interface and advanced functionalities.",
+      "tags": ["React", "Node.js", "MongoDB"],
+      "icon": "users",
+      "status": "Completed"
+    },
+    {
+      "title": "Serenitech",
+      "description": "Smart bracelet and mobile/web application for children with ASD, facilitating medical care and tracking.",
+      "tags": ["React Native", "IoT", "Firebase"],
+      "icon": "heart",
+      "status": "Completed"
+    }
+  ],
+  "skills": [
+    "JavaScript, TypeScript, Java, PHP",
+    "React, React Native, Next.js, Vue.js",
+    "Node.js, Express, CakePHP, Yii Framework",
+    "MongoDB, MySQL, PostgreSQL",
+    "Git, Docker, AWS, Vercel",
+    "Figma, Adobe XD, Canva"
+  ],
+  "contact": {
+    "email": "jorge130204@gmail.com",
+    "phone": "+52 614 123 4567",
+    "location": "Chihuahua, Mexico",
+    "availability": "Available for freelance projects and job opportunities"
+  },
+  "stats": {
+    "projects": "5+",
+    "experience": "1+",
+    "technologies": "12+",
+    "graduation": "2024"
+  },
+  "stats_labels": {
+    "projects": "Projects Completed",
+    "experience": "Years of Experience",
+    "technologies": "Technologies",
+    "graduation": "Year of Graduation"
+  },
+  "age_unit": "years",
+  "nav": {
+    "about": "About Me",
+    "experience": "Experience",
+    "projects": "Projects",
+    "skills": "Skills",
+    "education": "Education",
+    "contact": "Contact"
+  }
+  ,
+  "title-languages": "Languages"
+
+  ,
+  "contact-label-email": "Email",
+  "contact-label-phone": "Phone",
+  "contact-label-location": "Location",
+  "contact-label-availability": "Availability",
+
+  "label-name": "Name",
+  "label-email": "Email",
+  "label-message": "Message",
+  "placeholder-name": "Your name",
+  "placeholder-email": "your@email.com",
+  "placeholder-message": "Tell me about your project...",
+  "btn-submit-text": "Send Message"
+  ,
+  "footer-rights": "© 2024 Jorge Alberto Valenzuela Castañón. All rights reserved."
+}

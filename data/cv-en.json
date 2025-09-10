@@ -1,0 +1,65 @@
+{
+  "name": "JORGE ALBERTO VALENZUELA CASTAÑÓN",
+  "title": "SOFTWARE DEVELOPER | FULLSTACK | SYSTEMS MANAGEMENT",
+  "summary": "",
+  "education": [
+    {
+      "degree": "Bachelor in Information Technologies, Software Development and Management",
+      "institution": "Universidad Tecnológica de Chihuahua (UTCH)",
+      "year": "2024 – Present",
+      "status": "Ongoing"
+    },
+    {
+      "degree": "Higher University Technician in Information Technologies, Software Development",
+      "institution": "Universidad Tecnológica de Chihuahua (UTCH)",
+      "year": "2022 - 2024",
+      "status": "Graduate"
+    },
+    {
+      "degree": "High School Technological in Programming",
+      "institution": "Colegio de Estudios Científicos y Tecnológicos del Estado de Chihuahua (CECyTECH)",
+      "year": "2019 - 2022",
+      "status": "Graduate"
+    }
+  ],
+  "experience": [
+    {
+      "position": "Software Developer & Systems Manager",
+      "company": "Municipal Public Security Office (Municipality of Chihuahua)",
+      "period": "2024 – Present",
+      "description": "Development of internal systems with backend and frontend focus; implementation of access and document control solutions; user support for administrative and operational staff. Interim contract, renewed every 6 months."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Serenitech",
+      "description": "Bracelet and application (mobile/web) for children with ASD. Developed with Next.js, React Native, Firebase and ESP32 to facilitate care and tracking.",
+      "technologies": ["Next.js", "React Native", "Firebase", "ESP32"],
+      "status": "Completed"
+    },
+    {
+      "title": "Kolabr",
+      "description": "Comprehensive coordination platform for efficient task and team management.",
+      "technologies": ["SvelteKit"],
+      "status": "Completed"
+    }
+  ],
+  "skills": [
+    "Languages: PHP, TypeScript, JavaScript, Java, C#",
+    "Frontend: Next.js, React, React Native, HTML, CSS, Bootstrap",
+    "Backend: CakePHP, Node.js, Yii2",
+    "Databases: MariaDB, MySQL, PostgreSQL, MongoDB",
+    "Tools: Postman, Docker, Git, GitHub, Vercel",
+    "Design/UI: Figma"
+  ],
+  "contact": {
+    "email": "jorge130204@gmail.com",
+    "phone": "+52 (614)-151-0609",
+    "location": "Chihuahua, Chihuahua, Mexico",
+    "availability": "Available for projects and opportunities"
+  },
+  "languages": [
+    { "name": "Spanish", "level": "Native", "flag": "🇪🇸" },
+    { "name": "English", "level": "Advanced (B2)", "flag": "🇺🇸" }
+  ]
+}
